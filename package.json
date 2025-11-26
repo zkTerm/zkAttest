@@ -1,0 +1,54 @@
+{
+  "name": "@zkterm/zkattest",
+  "version": "1.0.0",
+  "description": "Privacy-preserving data attestation using zkPass zkTLS. Generate cryptographic proofs of real-world data from any website without revealing the underlying information.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Run examples in examples/ folder\" && exit 0"
+  },
+  "keywords": [
+    "zkattest",
+    "zkterm",
+    "zero-knowledge",
+    "zk-proof",
+    "zkpass",
+    "zktls",
+    "attestation",
+    "privacy",
+    "tls",
+    "oracle",
+    "web-proof",
+    "data-verification",
+    "identity",
+    "credentials",
+    "privacy-preserving"
+  ],
+  "author": "zkTerm",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zkterm/zkattest"
+  },
+  "homepage": "https://zkterm.io",
+  "bugs": {
+    "url": "https://github.com/zkterm/zkattest/issues"
+  },
+  "dependencies": {
+    "snarkjs": "^0.7.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

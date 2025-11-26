@@ -1,0 +1,8 @@
+{
+  "name": "zkattest-zktls-example",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@zkterm/zkattest": "^1.0.0"
+  }
+}
